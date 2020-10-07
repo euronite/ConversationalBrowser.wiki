@@ -34,6 +34,6 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 19**	
 * **Week 20**	
 * **Week 21**	
-* **Week 22**	
+* **Week 22** Submission of dissertation to supervisor	
 * **Week 23 [TERM ENDS]**	
 * **Week 24** Dissertation submission deadline and presentations.	
