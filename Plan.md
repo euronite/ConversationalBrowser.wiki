@@ -1,0 +1,39 @@
+# Plan	
+	
+A Browser for Conversational Data	
+Reo Kumagai	
+2314838k	
+Alessandro Vinciarelli	
+	
+Week-by-week plan for the whole project. Update this as you go along.	
+	
+## Winter semester	
+	
+* **Week 1**	Checking reports and bidding
+* **Week 2**	Getting in contact with supervisor
+* **Week 3**	Learning pyqt5 and reading up on information
+* **Week 4**	Analyse and manipulate csv data
+* **Week 5**	Wireframes, prototypes and mockups
+* **Week 6**	Implement GUI
+* **Week 7**	Connect gui to operate on csv file
+* **Week 8**	
+* **Week 9**	
+* **Week 10**	
+* **Week 11 [PROJECT WEEK]**	Complete basic functioning GUI
+* **Week 12 [PROJECT WEEK]** Status report submitted.	Complete status report
+	
+## Winter break	
+	
+## Spring Semester	
+	
+* **Week 13**	
+* **Week 14**	
+* **Week 15**	
+* **Week 16**	
+* **Week 17**	
+* **Week 19**	
+* **Week 20**	
+* **Week 21**	
+* **Week 22**	
+* **Week 23 [TERM ENDS]**	
+* **Week 24** Dissertation submission deadline and presentations.	
