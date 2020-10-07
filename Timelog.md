@@ -27,3 +27,4 @@ Alessandro Vinciarelli
 ### 7th October
 * 1hr PyQt5 tutorial 
 * 0.5hr sorted out github wiki to host timelogs, meeting notes, plan
+* 1.5hr PyQt5 tutorial, PyQt5Graph tutorial, Pytest tutorial
