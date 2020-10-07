@@ -26,3 +26,4 @@ Alessandro Vinciarelli
 * 1hr Setting up github repository, github automated testing and linting
 ### 7th October
 * 1hr PyQt5 tutorial 
+* 0.5hr sorted out github wiki to host timelogs, meeting notes, plan
