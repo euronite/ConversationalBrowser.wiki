@@ -12,17 +12,17 @@ Alessandro Vinciarelli
 * Follow the structure provided, grouping time by weeks.  Quantise time to the half hour.
 ## Week 1
 ### 23rd September
-0.5hr Read the project Information
-1hr Read through project proposals and ranked
+* 0.5hr Read the project Information
+* 1hr Read through project proposals and ranked
 
 ## Week 2
 ### 1st October
-0.5hr Read through intial article sent by supervisor
+* 0.5hr Read through intial article sent by supervisor
 
 ## Week 3
-###5th October
-0.5hr Setup of trello, notetaking application, overleaf template for dissertation
-0.5hr Initial Meeting with supervisor
-1hr Setting up github repository, github automated testing and linting
-###7th October
-1hr PyQt5 tutorial 
+### 5th October
+* 0.5hr Setup of trello, notetaking application, overleaf template for dissertation
+* 0.5hr Initial Meeting with supervisor
+* 1hr Setting up github repository, github automated testing and linting
+### 7th October
+* 1hr PyQt5 tutorial 
