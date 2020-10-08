@@ -30,3 +30,4 @@ Alessandro Vinciarelli
 * 1.5hr PyQt5 tutorial, PyQt5Graph tutorial, Pytest tutorial
 ### 8th October
 * 0.5hrs deciding functional/non-functional requirements of browser
+* 0.5hrs reading on conversational data, researching other possible browsers of converational data
