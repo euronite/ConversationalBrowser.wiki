@@ -32,5 +32,6 @@
 * *0.5hr* deciding functional/non-functional requirements of browser
 * *0.5hr* reading on conversational data, researching other possible browsers of converational data
 ### 9th October
-* 0.5hrs Researching more regarding conversational data
-* 0.5hrs Installing Qt5 designer and setting up pycharm
+* *0.5hr* Researching more regarding conversational data
+* *0.5hr* Installing Qt5 designer and setting up pycharm
+* *2hr* Learning PyQt5 Designer + Pyqtgraphs
