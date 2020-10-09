@@ -31,3 +31,6 @@ Alessandro Vinciarelli
 ### 8th October
 * 0.5hrs deciding functional/non-functional requirements of browser
 * 0.5hrs reading on conversational data, researching other possible browsers of converational data
+### 9th October
+* 0.5hrs Researching more regarding conversational data
+* 0.5hrs Installing Qt5 designer and setting up pycharm
