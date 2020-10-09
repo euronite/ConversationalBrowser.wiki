@@ -1,9 +1,9 @@
 # Plan	
 	
-A Browser for Conversational Data	
-Reo Kumagai	
-2314838k	
-Alessandro Vinciarelli	
+* A Browser for Conversational Data	
+* Reo Kumagai	
+* 2314838k	
+* Alessandro Vinciarelli	
 	
 Week-by-week plan for the whole project. Update this as you go along.	
 	
@@ -12,13 +12,13 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 1**	Checking reports and bidding
 * **Week 2**	Getting in contact with supervisor
 * **Week 3**	Learning pyqt5 and reading up on information
-* **Week 4**	Analyse and manipulate csv data
-* **Week 5**	Wireframes, prototypes and mockups
-* **Week 6**	Implement GUI
-* **Week 7**	Connect gui to operate on csv file
-* **Week 8**	
-* **Week 9**	
-* **Week 10**	
+* **Week 4**	Analyse and manipulate csv data, Wireframes, prototypes and mockups
+* **Week 5**	Start implementation of GUI design
+* **Week 6**	Complete GUI
+* **Week 7**	Start visualisation section, displaying of CSV data to GUI
+* **Week 8**	Complete visualisation section
+* **Week 9**	buffer week to refine and complete any unfinished issues.
+* **Week 10**	testing, gathering any additional feature requests.
 * **Week 11 [PROJECT WEEK]**	Complete basic functioning GUI
 * **Week 12 [PROJECT WEEK]** Status report submitted.	Complete status report
 	
