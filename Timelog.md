@@ -35,3 +35,7 @@
 * *0.5hr* Researching more regarding conversational data
 * *0.5hr* Installing Qt5 designer and setting up pycharm
 * *2hr* Learning PyQt5 Designer + Pyqtgraphs
+
+## Week 4
+### 12 October 
+* *0.5hr* Meeting with supervisor to ask questions. 
