@@ -37,5 +37,7 @@
 * *2hr* Learning PyQt5 Designer + Pyqtgraphs
 
 ## Week 4
-### 12 October 
+### 12th October 
 * *0.5hr* Meeting with supervisor to ask questions. 
+### 13th October
+* *1.5hr* Manipulating csv data to start producing means, total time, occurrences of various conversational data cues in jupyter notebook
