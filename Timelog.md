@@ -41,3 +41,5 @@
 * *0.5hr* Meeting with supervisor to ask questions. 
 ### 13th October
 * *1.5hr* Manipulating csv data to start producing means, total time, occurrences of various conversational data cues in jupyter notebook
+### 14th October
+* *1hr* Added further functions to manipulate csv data to produce results
