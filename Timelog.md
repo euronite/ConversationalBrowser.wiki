@@ -43,3 +43,6 @@
 * *1.5hr* Manipulating csv data to start producing means, total time, occurrences of various conversational data cues in jupyter notebook
 ### 14th October
 * *1hr* Added further functions to manipulate csv data to produce results
+### 15th October
+* *0.5hr* Fixed issue with only counting cues once
+* *1.5hr* Restructuring dataframe to make it easier to extract information
