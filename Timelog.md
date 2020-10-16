@@ -46,3 +46,6 @@
 ### 15th October
 * *0.5hr* Fixed issue with only counting cues once
 * *1.5hr* Restructuring dataframe to make it easier to extract information
+### 16th October
+* *0.5hr* Continued to write function that restructures dataframe to extract information
+* *3hr* Writing functions to manipulate csv data
