@@ -49,3 +49,7 @@
 ### 16th October
 * *0.5hr* Continued to write function that restructures dataframe to extract information
 * *3hr* Writing functions to manipulate csv data
+
+## Week 5
+### 19th October 
+* *0.5* Meeting with supervisor. Discussed next steps.
