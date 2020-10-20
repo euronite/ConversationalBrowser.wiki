@@ -52,4 +52,6 @@
 
 ## Week 5
 ### 19th October 
-* *0.5* Meeting with supervisor. Discussed next steps.
+* *0.5h* Meeting with supervisor. Discussed next steps.
+### 20th October
+* *2h* Finished basic statistic functions for analysing the data
