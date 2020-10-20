@@ -55,3 +55,4 @@
 * *0.5h* Meeting with supervisor. Discussed next steps.
 ### 20th October
 * *2h* Finished basic statistic functions for analysing the data
+* *1h* Tidied up code, exported notebook as .py file. Started implementation of UI design prototypes
