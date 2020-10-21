@@ -56,3 +56,5 @@
 ### 20th October
 * *2h* Finished basic statistic functions for analysing the data
 * *1h* Tidied up code, exported notebook as .py file. Started implementation of UI design prototypes
+### 21 October
+* *2.5hr* Setting up unit tests, sorting out bugs
