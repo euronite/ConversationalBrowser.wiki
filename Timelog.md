@@ -58,3 +58,5 @@
 * *1h* Tidied up code, exported notebook as .py file. Started implementation of UI design prototypes
 ### 21 October
 * *2.5hr* Setting up unit tests, sorting out bugs
+### 22 October
+* *3hr* Completed unit tests, fixing bugs
