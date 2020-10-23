@@ -60,3 +60,5 @@
 * *2.5hr* Setting up unit tests, sorting out bugs
 ### 22 October
 * *3hr* Completed unit tests, fixing bugs
+### 23 October
+* *3hr* Researching and starting wireframe designs.
