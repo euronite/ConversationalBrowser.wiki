@@ -62,3 +62,9 @@
 * *3hr* Completed unit tests, fixing bugs
 ### 23 October
 * *3hr* Researching and starting wireframe designs.
+
+## Week 6
+### 26th October 
+* *1hr* Meeting with supervisor. Discussed next steps
+### 28th October
+* *3hr* Created visualisation of specific non-verbal cues
