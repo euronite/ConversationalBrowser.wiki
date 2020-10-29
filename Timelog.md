@@ -69,4 +69,4 @@
 ### 28th October
 * *3hr* Created visualisation of specific non-verbal cues
 ### 29th October
-* *1.5hr* Unit tested new code 
+* *1.5hr* fixed visualisations, created unit tests
