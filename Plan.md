@@ -13,9 +13,9 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 2**	Getting in contact with supervisor
 * **Week 3**	Learning pyqt5 and reading up on information
 * **Week 4**	Analyse and manipulate csv data, start producing useful data from this
-* **Week 5**	Finish up analysis of the data. Start wireframes, prototypes and mockups
-* **Week 6**	Start implementation of GUI design
-* **Week 7**	Complete GUI
+* **Week 5**	Finish up analysis of the data. 
+* **Week 6**	Create visualisations of the data. Start wireframes, prototypes and mockups
+* **Week 7**	Start GUI
 * **Week 8**	Start visualisation section, displaying of CSV data to GUI
 * **Week 9**	Complete visualisation section
 * **Week 10**	testing, gathering any additional feature requests.
