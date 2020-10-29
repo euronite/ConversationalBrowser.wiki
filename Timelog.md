@@ -68,3 +68,5 @@
 * *1hr* Meeting with supervisor. Discussed next steps
 ### 28th October
 * *3hr* Created visualisation of specific non-verbal cues
+### 29th October
+* *1.5hr* Unit tested new code 
