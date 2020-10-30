@@ -70,3 +70,5 @@
 * *3hr* Created visualisation of specific non-verbal cues
 ### 29th October
 * *1.5hr* fixed visualisations, created unit tests
+### 30 October
+* *1.5hr* fixing unit test failure, creating visualisation
