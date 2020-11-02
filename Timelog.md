@@ -72,3 +72,7 @@
 * *1.5hr* fixed visualisations, created unit tests
 ### 30 October
 * *1.5hr* fixing unit test failure, creating visualisation
+
+## Week 7
+### 2nd November
+* *1hr* Meeting with supervisor
