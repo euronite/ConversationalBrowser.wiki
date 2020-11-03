@@ -76,3 +76,5 @@
 ## Week 7
 ### 2nd November
 * *1hr* Meeting with supervisor
+### 3rd November
+* *1.5hr* Putting together visualisations
