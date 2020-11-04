@@ -78,3 +78,5 @@
 * *1hr* Meeting with supervisor
 ### 3rd November
 * *1.5hr* Putting together visualisations
+### 4th November 
+* *2hr* Designing UI wireframes, user flow diagrams
