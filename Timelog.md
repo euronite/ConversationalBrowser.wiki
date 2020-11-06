@@ -82,3 +82,4 @@
 * *2hr* Designing UI wireframes, user flow diagrams
 ### 6th November
 * *2hr* QtDesigner to create user interface
+* *1hr* Loading in data via button press
