@@ -87,3 +87,5 @@
 ## Week 8
 ### 9th November
 * *1hr* Meeting with supervisor
+### 10th November
+* *1.5hr* Writing code for loading data more robustly. 
