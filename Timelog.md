@@ -89,3 +89,5 @@
 * *1hr* Meeting with supervisor
 ### 10th November
 * *1.5hr* Writing code for loading data more robustly. 
+* *2hr* Writing code for GUI
+* *0.5hr* Fixing pipeline issues
