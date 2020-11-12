@@ -93,3 +93,4 @@
 * *0.5hr* Fixing pipeline issues
 ### 12 November
 * *1.5hr* removing pyqtgraph and replacing with matplotlib
+* *2hr* Research and implementation of multi select checkbox in pyqt5
