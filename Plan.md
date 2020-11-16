@@ -26,7 +26,7 @@ Week-by-week plan for the whole project. Update this as you go along.
 	
 ## Spring Semester	
 	
-* **Week 13**	
+* **Week 13** Evaluation of the browser
 * **Week 14**	
 * **Week 15**	
 * **Week 16**	
