@@ -98,4 +98,4 @@
 
 ## Week 9
 ### 16th November
-* *1hr* Meting with supervisor, show beginning of UI
+* *1hr* Meeting with supervisor, show beginning of UI.
