@@ -16,8 +16,8 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 5**	Finish up analysis of the data. 
 * **Week 6**	Create visualisations of the data. Start wireframes, prototypes and mockups
 * **Week 7**	Start GUI
-* **Week 8**	Start visualisation section, displaying of CSV data to GUI
-* **Week 9**	Complete visualisation section
+* **Week 8**	Continue GUI
+* **Week 9**	Finish GUI, Start visualisation section, displaying of CSV data to GUI 
 * **Week 10**	testing, gathering any additional feature requests.
 * **Week 11 [PROJECT WEEK]**	Complete basic functioning GUI
 * **Week 12 [PROJECT WEEK]** Status report submitted.	Complete status report
