@@ -95,3 +95,7 @@
 * *1.5hr* removing pyqtgraph and replacing with matplotlib
 * *2hr* Research and implementation of multi select checkbox in pyqt5
 * *2hr* Implementation of dialog box for multi select checkbox for call ids 
+
+## Week 9
+### 16th November
+* *1hr* Meting with supervisor, show beginning of UI
