@@ -99,3 +99,5 @@
 ## Week 9
 ### 16th November
 * *1hr* Meeting with supervisor, show beginning of UI.
+### 17th November 
+* *1hr* Progress made on implementation of multi select item using listview
