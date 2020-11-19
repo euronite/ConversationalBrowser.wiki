@@ -103,3 +103,5 @@
 * *1hr* Progress made on implementation of multi select item using listview
 * *0.5hr* Finished implementation of multi select checkboxes call id
 * *1.5hr* Start of implementation of Display Graph button  functionality. Issues with getting selected call id dataframe 
+### 19th November
+* *3hr* Implementation of gender filters for GUI and logic
