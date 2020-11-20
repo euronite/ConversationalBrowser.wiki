@@ -105,3 +105,5 @@
 * *1.5hr* Start of implementation of Display Graph button  functionality. Issues with getting selected call id dataframe 
 ### 19th November
 * *3hr* Implementation of gender filters for GUI and logic
+### 20th November
+* *2.5hr* Completed implementation of average and duration features
