@@ -9,3 +9,6 @@
 * Describe the implementations, classes, requirements, functionalities. These were requests, etc. Relationships between the classes. Tests etc.
 * Evaluation: asking a few ppl to test (5 perhaps minimum) to do a task. Get a feedback. Quantitative and qualitative, assesses the system. Open comments at the end (suggestions for improvements). Interpret them, explain. Then provide suggestions on improving it.
 * Conclusion chapter. Summarise what was done. Mention the main things I learned. What I've got out of it. 
+
+
+* Should start the less creative parts of the dissertation.
