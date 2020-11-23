@@ -107,3 +107,7 @@
 * *3hr* Implementation of gender filters for GUI and logic
 ### 20th November
 * *2.5hr* Completed implementation of average and duration features
+
+## Week 10
+### 23th November 
+* *0.5hr* Meeting with supervisor, discussion of the dissertation
