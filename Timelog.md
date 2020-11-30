@@ -111,3 +111,10 @@
 ## Week 10
 ### 23th November 
 * *0.5hr* Meeting with supervisor, discussion of the dissertation
+
+### 27th November
+* *0.5hr* Dissertation abstract writing
+
+## Week 11
+### 30th November
+* *0.5hr* Meeting with supervisor
