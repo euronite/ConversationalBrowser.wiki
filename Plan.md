@@ -18,8 +18,8 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 7**	Start GUI
 * **Week 8**	Continue GUI
 * **Week 9**	Finish GUI, Start visualisation section, displaying of CSV data to GUI 
-* **Week 10**	testing, gathering any additional feature requests.
-* **Week 11 [PROJECT WEEK]**	Complete basic functioning GUI
+* **Week 10**	Finishing GUI
+* **Week 11 [PROJECT WEEK]**	Complete basic functioning GUI and tests
 * **Week 12 [PROJECT WEEK]** Status report submitted.	Complete status report
 	
 ## Winter break	
@@ -27,9 +27,9 @@ Week-by-week plan for the whole project. Update this as you go along.
 ## Spring Semester	
 	
 * **Week 13** Evaluation of the browser
-* **Week 14**	
-* **Week 15**	
-* **Week 16**	
+* **Week 14** Evaluation of the data from the users
+* **Week 15** Dissertation writing 
+* **Week 16** Dissertation writing 
 * **Week 17**	
 * **Week 19**	
 * **Week 20**	
