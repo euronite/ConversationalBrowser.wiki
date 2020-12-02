@@ -118,3 +118,7 @@
 ## Week 11
 ### 30th November
 * *0.5hr* Meeting with supervisor
+
+### 2nd December
+* *0.5hr* Started writing background section of dissertation
+* *1hr* Dissertation competitor products writing
