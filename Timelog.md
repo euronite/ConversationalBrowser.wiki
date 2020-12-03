@@ -122,3 +122,6 @@
 ### 2nd December
 * *0.5hr* Started writing background section of dissertation
 * *1hr* Dissertation competitor products writing
+
+### 3rd December
+*1.5hr* Attempted to implement histogram, changes to plan. Unfinished and will need to redo the graphics display section
