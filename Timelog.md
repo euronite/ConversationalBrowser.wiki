@@ -125,3 +125,6 @@
 
 ### 3rd December
 *1.5hr* Attempted to implement histogram, changes to plan. Unfinished and will need to redo the graphics display section
+
+### 4th December 
+* *2hr* Writing code for displaying all 120 callers. Dynamic layouts for window resizing
