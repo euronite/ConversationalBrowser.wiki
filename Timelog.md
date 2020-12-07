@@ -131,4 +131,4 @@
 
 ## Week 12
 ### 7th December
-* *4hr* Writing code for subplots for the duration of each participant. Improvement in displaying 120 participant occurrences.
+* *5hr* Writing code for subplots for the duration of each participant. Improvement in displaying 120 participant occurrences.
