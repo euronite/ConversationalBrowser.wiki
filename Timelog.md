@@ -128,3 +128,6 @@
 
 ### 4th December 
 * *2hr* Writing code for displaying all 120 callers. Dynamic layouts for window resizing
+
+### 7th December
+* *4hr* Writing code for subplots for the duration of each participant. Improvement in displaying 120 participant occurrences.
