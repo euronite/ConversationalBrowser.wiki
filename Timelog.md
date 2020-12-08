@@ -132,3 +132,8 @@
 ## Week 12
 ### 7th December
 * *5hr* Writing code for subplots for the duration of each participant. Improvement in displaying 120 participant occurrences.
+
+## 8th December
+* *2hr* Dissertation writing lecture
+* *1hr* bug fixes for silence
+* *2hr* Dissertation writing lecture part 2.
