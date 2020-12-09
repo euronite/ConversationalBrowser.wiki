@@ -137,3 +137,6 @@
 * *2hr* Dissertation writing lecture
 * *1hr* bug fixes for silence
 * *2hr* Dissertation writing lecture part 2.
+
+## 9th December
+* *1hr* Fixing padding and researching error dialogs for empty df
