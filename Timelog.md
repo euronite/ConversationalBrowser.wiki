@@ -140,3 +140,6 @@
 
 ## 9th December
 * *1hr* Fixing padding and researching error dialogs for empty df
+
+## 10th December
+* *1hr* Research and writing some more information about existing products.
