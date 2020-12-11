@@ -144,6 +144,7 @@
 ## 10th December
 * *1hr* Research and writing some more information about existing products.
 
-##11th December
+## 11th December
 * *2hr* export functionality implementation
 * *1hr* Unit tests for models
+* *2hr* pytest-qt setup and fixes to pipeline
