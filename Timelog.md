@@ -143,3 +143,7 @@
 
 ## 10th December
 * *1hr* Research and writing some more information about existing products.
+
+##11th December
+* *2hr* export functionality implementation
+* *1hr* Unit tests for models
