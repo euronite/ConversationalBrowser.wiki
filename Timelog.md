@@ -133,18 +133,23 @@
 ### 7th December
 * *5hr* Writing code for subplots for the duration of each participant. Improvement in displaying 120 participant occurrences.
 
-## 8th December
+### 8th December
 * *2hr* Dissertation writing lecture
 * *1hr* bug fixes for silence
 * *2hr* Dissertation writing lecture part 2.
 
-## 9th December
+### 9th December
 * *1hr* Fixing padding and researching error dialogs for empty df
 
-## 10th December
+### 10th December
 * *1hr* Research and writing some more information about existing products.
 
-## 11th December
+### 11th December
 * *2hr* export functionality implementation
 * *1hr* Unit tests for models
 * *2hr* pytest-qt setup and fixes to pipeline
+
+## Week 13
+### 14th December
+* *3hr* Unit tests for caller dialog, pytest-qt difficult to use
+* *2.5hr* Replaced old dropdown menu for cues with dialog button multi select
