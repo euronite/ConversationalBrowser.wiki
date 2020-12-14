@@ -153,3 +153,4 @@
 ### 14th December
 * *3hr* Unit tests for caller dialog, pytest-qt difficult to use
 * *2.5hr* Replaced old dropdown menu for cues with dialog button multi select
+* *0.5hr* fixing pipeline pytest-qt issues
