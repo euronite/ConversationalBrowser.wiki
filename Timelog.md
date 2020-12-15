@@ -155,3 +155,7 @@
 * *2.5hr* Replaced old dropdown menu for cues with dialog button multi select
 * *0.5hr* fixing pipeline pytest-qt issues
 * *0.5hr* refactored displaymmpl
+
+### 15th December
+* *1.5hr* Writing status report, half completed
+* *3hr* Refactored one of the complexity failing functions in graph.py
