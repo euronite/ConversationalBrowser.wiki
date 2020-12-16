@@ -160,3 +160,7 @@
 * *1.5hr* Writing status report, half completed
 * *3hr* Refactored one of the complexity failing functions in graph.py
 * *2hr* Writing unit tests
+
+### 16th December
+* *2hr* Writing code and improving visual style
+* *3hr* Fixing bugs
