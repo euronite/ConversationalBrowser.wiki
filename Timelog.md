@@ -164,3 +164,6 @@
 ### 16th December
 * *2hr* Writing code and improving visual style
 * *3hr* Fixing bugs
+
+## 17th December
+* *4.5hr* Writing Unit tests, fixing bugs
