@@ -166,4 +166,5 @@
 * *3hr* Fixing bugs
 
 ## 17th December
+* *2hr* finished report, submitted
 * *4.5hr* Writing Unit tests, fixing bugs
