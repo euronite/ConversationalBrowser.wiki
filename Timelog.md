@@ -172,3 +172,4 @@
 ## 11th January
 * *0.5hr* Meeting with supervisor
 * *0.5hr* Research into UI testing.
+* *0.5hr* Writing dissertation functional requirements.
