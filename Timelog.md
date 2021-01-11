@@ -168,3 +168,6 @@
 ## 17th December
 * *2hr* finished report, submitted
 * *4.5hr* Writing Unit tests, fixing bugs
+
+## 11th January
+* *0.5hr* Meeting with supervisor
