@@ -26,14 +26,14 @@ Week-by-week plan for the whole project. Update this as you go along.
 	
 ## Spring Semester	
 	
-* **Week 13** Evaluation of the browser
-* **Week 14** Evaluation of the data from the users
-* **Week 15** Dissertation writing 
-* **Week 16** Dissertation writing 
-* **Week 17**	
-* **Week 19**	
-* **Week 20**	
-* **Week 21**	
+* **Week 13** Evaluation of the browser plans
+* **Week 14** Getting the data from the users
+* **Week 15** Evaluation and improvements
+* **Week 16** Improvements to code
+* **Week 17** Week to sort out any loose ends
+* **Week 19** Write tests, refactor code and documentation
+* **Week 20** Complete tests
+* **Week 21** Dissertation writing
 * **Week 22** Submission of dissertation to supervisor	
 * **Week 23 [TERM ENDS]**	
 * **Week 24** Dissertation submission deadline and presentations.	
