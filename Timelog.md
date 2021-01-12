@@ -177,3 +177,4 @@
 
 ### 12th January
 * *1hr* Reading checklist requirements, filling it out and sending to supervisor.
+* *0.5hr* Started writing the briefing for the evaluation and constructing the tasks 
