@@ -165,11 +165,15 @@
 * *2hr* Writing code and improving visual style
 * *3hr* Fixing bugs
 
-## 17th December
+### 17th December
 * *2hr* finished report, submitted
 * *4.5hr* Writing Unit tests, fixing bugs
 
+## Week 14
 ## 11th January
 * *0.5hr* Meeting with supervisor
 * *0.5hr* Research into UI testing.
 * *0.5hr* Writing dissertation functional requirements.
+
+## 12th January
+* *1hr* Reading checklist requirements, filling it out and sending to supervisor.
