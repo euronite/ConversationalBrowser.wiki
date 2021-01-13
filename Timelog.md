@@ -180,3 +180,6 @@
 * *0.5hr* Started writing the briefing for the evaluation and constructing the tasks 
 * *0.5hr* Continuing to put together the Google forms for the evaluation
 * *0.5hr* Dissertation, completed non functional requirements, started on the design of the system section
+
+### 13th January
+* *2.5hr* Writing dissertation, completed design of UI interface, started on the implementation.
