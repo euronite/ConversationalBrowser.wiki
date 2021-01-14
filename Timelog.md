@@ -183,3 +183,6 @@
 
 ### 13th January
 * *2.5hr* Writing dissertation, completed design of UI interface, started on the implementation.
+
+### 14th January
+* *1hr* Writing dissertation and creating the figures for the implementation (Architecture choices).
