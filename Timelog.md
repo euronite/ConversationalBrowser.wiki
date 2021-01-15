@@ -188,3 +188,4 @@
 * *1hr* Writing dissertation and creating the figures for the implementation (Architecture choices).
 * *0.5hr* Writing more of the implementation. Completed the evaluation draft.
 * *0.5hr* creating an executable for the project for the evaluation.
+* *0.5hr* fixed test fail due to typo, executable file creation not working still
