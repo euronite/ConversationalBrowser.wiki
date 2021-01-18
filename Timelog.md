@@ -190,5 +190,7 @@
 * *0.5hr* creating an executable for the project for the evaluation.
 * *0.5hr* fixed test fail due to typo, executable file creation not working still
 
-### 15 January
+## Week 15
+### 18 January
 * *0.5hr* Meeting
+* *1.5hr* Creating dummy data for the evaluation and updating the evaluation.
