@@ -194,3 +194,4 @@
 ### 18 January
 * *0.5hr* Meeting
 * *1.5hr* Creating dummy data for the evaluation and updating the evaluation.
+* *0.5hr* research and testing into pyinstaller, .exe file still way too large to use
