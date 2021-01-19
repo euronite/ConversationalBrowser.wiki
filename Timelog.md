@@ -199,3 +199,4 @@
 ### 19th January
 * *2hr* Troubleshooting evaluation. One of the participants had issues on their PC which slowed down everything. Now resolved.
 * *1hr* Trying to produce exe file for windows to avoid a complicated install.
+* *1hr* Updating information for the installation process on README.md.
