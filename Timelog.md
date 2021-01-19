@@ -195,3 +195,7 @@
 * *0.5hr* Meeting
 * *1.5hr* Creating dummy data for the evaluation and updating the evaluation.
 * *0.5hr* research and testing into pyinstaller, .exe file still way too large to use
+
+### 19th January
+* *2hr* Troubleshooting evaluation. One of the participants had issues on their PC which slowed down everything. Now resolved.
+* *1hr* Trying to produce exe file for windows to avoid a complicated install.
