@@ -203,3 +203,5 @@
 
 ### 20th January
 * *0.5hr* Evaluations for 3 more ppl
+### 22 January
+* *5hr* Writing sections of the dissertation. Wrote parts of the methology for the evaluation and expanded the implementation.
