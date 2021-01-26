@@ -207,4 +207,8 @@
 * *5hr* Writing sections of the dissertation. Wrote parts of the methology for the evaluation and expanded the implementation.
 
 ## Week 16
+### 25th January
 * *0.5hr* Meeting with supervisor
+
+## 26th January
+* *1.5hr* Collecting images, writing implementation details.
