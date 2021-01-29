@@ -210,8 +210,8 @@
 ### 25th January
 * *0.5hr* Meeting with supervisor
 
-## 26th January
+### 26th January
 * *1.5hr* Collecting images, writing implementation details.
 
-## 29th January
+### 29th January
 * *1.5hr* Writing evaluation details
