@@ -212,3 +212,6 @@
 
 ## 26th January
 * *1.5hr* Collecting images, writing implementation details.
+
+## 29th January
+* *1.5hr* Writing evaluation details
