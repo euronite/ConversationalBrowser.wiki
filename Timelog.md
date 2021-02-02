@@ -215,3 +215,7 @@
 
 ### 29th January
 * *1.5hr* Writing evaluation details
+
+## Week 17
+### 2nd February
+* *1hr* Writing parts of the evaluation and conclusion.
