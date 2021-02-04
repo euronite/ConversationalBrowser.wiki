@@ -219,3 +219,6 @@
 ## Week 17
 ### 2nd February
 * *1hr* Writing parts of the evaluation and conclusion.
+
+## 4th February
+* *1hr* Writing the motivation and aim of project.
