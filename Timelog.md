@@ -220,5 +220,9 @@
 ### 2nd February
 * *1hr* Writing parts of the evaluation and conclusion.
 
-## 4th February
+### 4th February
 * *1hr* Writing the motivation and aim of project.
+
+## Week 18
+### 8th February
+* *0.5hr* Meeting with supervisor
