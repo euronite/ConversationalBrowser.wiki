@@ -227,3 +227,5 @@
 ### 8th February
 * *0.5hr* Trying to get evaluations back. Found new people to do the experiment
 * *0.5hr* Meeting with supervisor
+### 9th February
+* *1hr* Analysing and writing the evaluation
