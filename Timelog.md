@@ -229,3 +229,5 @@
 * *0.5hr* Meeting with supervisor
 ### 9th February
 * *1hr* Analysing and writing the evaluation
+### 10th February
+* *1hr* Fixing bugs from evaluation and improvements.
