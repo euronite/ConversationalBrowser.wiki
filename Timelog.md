@@ -231,3 +231,6 @@
 * *1hr* Analysing and writing the evaluation
 ### 10th February
 * *1hr* Fixing bugs from evaluation and improvements.
+
+### 12th February
+* *4hr* fixing bugs, improvements to UI and pipeline updates
