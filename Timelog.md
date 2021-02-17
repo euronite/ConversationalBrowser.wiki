@@ -234,3 +234,7 @@
 
 ### 12th February
 * *4hr* fixing bugs, improvements to UI and pipeline updates
+
+## Week 19
+### 17th February
+* *4hr* Unit tests
