@@ -241,3 +241,4 @@
 
 ### 18th February
 * *0.5hr* Writing abstract
+* *2.hr* Writing comments and documentation for application main, data manipulation, model and graph files.
