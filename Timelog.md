@@ -238,3 +238,6 @@
 ## Week 19
 ### 17th February
 * *4hr* Unit tests
+
+### 18th February
+* *0.5hr* Writing abstract
