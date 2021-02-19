@@ -245,3 +245,4 @@
 
 ### 19th February
 * *1hr* finished code commenting
+* *1hr* Pipeline and documentation generation
