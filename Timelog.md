@@ -250,3 +250,4 @@
 ## Week 20
 ### 22nd February
 * *0.5hr* Meeting with supervisor
+* *1.5.hr* Writing requirements and implementation of the disseration.
