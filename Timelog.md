@@ -246,3 +246,7 @@
 ### 19th February
 * *1hr* finished code commenting
 * *1hr* Pipeline and documentation generation
+
+## Week 20
+### 22nd February
+* *0.5hr* Meeting with supervisor
