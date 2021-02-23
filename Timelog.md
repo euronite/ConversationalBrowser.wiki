@@ -251,3 +251,6 @@
 ### 22nd February
 * *0.5hr* Meeting with supervisor
 * *1.5.hr* Writing requirements and implementation of the disseration.
+
+### 23rd February
+* *2.5hr* Writing unit tests, updating documentation, updating dissertation.
