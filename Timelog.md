@@ -254,3 +254,6 @@
 
 ### 23rd February
 * *2.5hr* Writing unit tests, updating documentation, updating dissertation.
+
+### 24th February
+* *2.5hr* Writing some background and conclusion of the dissertation.
