@@ -257,3 +257,7 @@
 
 ### 24th February
 * *2.5hr* Writing some background and conclusion of the dissertation.
+
+## Week 21
+### 1st March
+* *0.5hr* Meeting with supervisor, sorting out kanban board.
