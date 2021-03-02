@@ -261,3 +261,6 @@
 ## Week 21
 ### 1st March
 * *0.5hr* Meeting with supervisor, sorting out kanban board.
+
+### 2nd March
+* *3hr* Dissertation extended, attempts to do multithreaded work failed. Too many errors.
