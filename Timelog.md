@@ -274,3 +274,4 @@
 ## Week 21
 * *1hr* Adding dissertation design information.
 * *1.5hr* Meeting with supervisor, setting up second evaluation.
+* *0.5hr* Adding evaluation 2 information to dissertation in preparation for results.
