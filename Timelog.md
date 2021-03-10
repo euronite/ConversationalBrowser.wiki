@@ -272,6 +272,10 @@
 * *3hr* Dissertation writing about background and further information about the motivation. Also written some information about the implementation.
 
 ## Week 21
+### 8th March
 * *1hr* Adding dissertation design information.
 * *1.5hr* Meeting with supervisor, setting up second evaluation.
 * *0.5hr* Adding evaluation 2 information to dissertation in preparation for results.
+
+### 10th March
+* *2hr* Writing dissertation evaluation information, proof reading draft evaluation and fixing figures.
