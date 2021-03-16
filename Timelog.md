@@ -279,3 +279,12 @@
 
 ### 10th March
 * *2hr* Writing dissertation evaluation information, proof reading draft evaluation and fixing figures.
+
+
+### 12th March
+* *4hr* Finalising draft, sending to supervisor
+
+
+## Week 22
+### 16th March
+* *0.5hr* Sorting out final handover of the project
