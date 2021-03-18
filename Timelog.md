@@ -288,3 +288,6 @@
 ## Week 22
 ### 16th March
 * *0.5hr* Sorting out final handover of the project
+
+### 18th March
+* *0.5hr* Sorting out trello board, looking into further information for the dissertation
