@@ -291,3 +291,6 @@
 
 ### 18th March
 * *0.5hr* Sorting out trello board, looking into further information for the dissertation
+
+## Week 23
+* *0.5hr* Meeting with supervisor to discuss disseration and final steps. Looked into the dissertation video.
