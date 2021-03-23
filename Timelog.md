@@ -293,4 +293,9 @@
 * *0.5hr* Sorting out trello board, looking into further information for the dissertation
 
 ## Week 23
+### 22nd March
 * *0.5hr* Meeting with supervisor to discuss disseration and final steps. Looked into the dissertation video.
+
+## Week 23
+### 23rd March
+* *1.5hr* Proof reading half the dissertation. Correction to spelling, grammar etc.
