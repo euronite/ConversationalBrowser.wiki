@@ -299,3 +299,5 @@
 ## Week 23
 ### 23rd March
 * *1.5hr* Proof reading half the dissertation. Correction to spelling, grammar etc.
+### 25th March
+* *1hr* Proof reading other half of dissertation, making corrections etc.
