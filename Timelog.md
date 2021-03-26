@@ -301,3 +301,9 @@
 * *1.5hr* Proof reading half the dissertation. Correction to spelling, grammar etc.
 ### 25th March
 * *1hr* Proof reading other half of dissertation, making corrections etc.
+
+###24th March
+* *0.5hr* Presentation work
+
+### 26th March
+* *2hr* Completing the presentation ready for sending.
