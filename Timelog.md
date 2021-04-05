@@ -315,3 +315,7 @@
 ### 2nd April
 * *0.5hr* Final changes
 * *0.5hr* reading dissertation, adding bits
+
+## Week 25
+### 5th April
+* *2hr* Added section to dissertation, corrected dissertation typos.
