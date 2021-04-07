@@ -319,3 +319,6 @@
 ## Week 25
 ### 5th April
 * *2hr* Added section to dissertation, corrected dissertation typos.
+
+### 7th April
+* *3hr* extra documentation, finishing up the files for submission
